@@ -1,3 +1,7 @@
+Itens: César
+Carrinho: Lucas
+Pagamento: Fábio
+
 Contrato do produto:
 
 `id: String`
