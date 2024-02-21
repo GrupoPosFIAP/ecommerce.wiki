@@ -22,6 +22,8 @@ Contrato do produto:
 `imagens: List<String>`
 
 
+***
+
 Contrato do carrinho:
 
 `id: String`
@@ -37,6 +39,8 @@ Contrato do carrinho:
 
 Status do carrinho: EM_PROGRESSO, ITENS_CONFIRMADOS, PAGO
 
+
+***
 
 Contrato do pagamento:
 
